@@ -7,7 +7,8 @@ import Button from './components/Button/Button'
 import Text from './components/Text'
 import StaticComponent from './components/StaticComponent'
 
-import UserList from './components/UserList.jsx'
+import UserList from './components/UserList'
+import UserListWithLoading from './components/UserListWithLoading'
 // import './App.css'
 
 
@@ -34,7 +35,7 @@ function App() {
 
       <br />
 
-      <UserList />
+      <UserListWithLoading />
     </>
   )
 }
