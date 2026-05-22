@@ -5,6 +5,7 @@ import CounterWithEffect from './components/CounterWithEffect'
 import Card from './components/Card'
 import Button from './components/Button/Button'
 import Text from './components/Text'
+import StaticComponent from './components/StaticComponent'
 // import './App.css'
 
 
@@ -25,6 +26,9 @@ function App() {
 
       <br />
       <Text  />
+
+      <br />
+      <StaticComponent />
     </>
   )
 }
