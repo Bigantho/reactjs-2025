@@ -6,6 +6,8 @@ import Card from './components/Card'
 import Button from './components/Button/Button'
 import Text from './components/Text'
 import StaticComponent from './components/StaticComponent'
+
+import UserList from './components/UserList.jsx'
 // import './App.css'
 
 
@@ -29,6 +31,10 @@ function App() {
 
       <br />
       <StaticComponent />
+
+      <br />
+
+      <UserList />
     </>
   )
 }
