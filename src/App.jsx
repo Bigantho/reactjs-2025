@@ -10,6 +10,8 @@ import StaticComponent from './components/StaticComponent'
 import UserList from './components/UserList'
 import UserListWithLoading from './components/UserListWithLoading'
 import SearchPost from './components/SearchPost/SearchPost'
+
+import CounterPro from './components/CounterPro'
 // import './App.css'
 
 
@@ -36,7 +38,7 @@ function App() {
 
       <br />
 
-      <SearchPost />
+      <CounterPro />
     </>
   )
 }
