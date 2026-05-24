@@ -12,7 +12,32 @@ import UserListWithLoading from './components/UserListWithLoading'
 import SearchPost from './components/SearchPost/SearchPost'
 
 import CounterPro from './components/CounterPro'
+import { createContext, useContext, useState } from 'react'
 // import './App.css'
+
+const ThemeContext = createContext() // Create a context to be share 
+
+function ThemeProvider({ children }) {
+  const [theme, setTheme] = useState("light")
+
+  const toggleTheme = () => {
+    setTheme((prevTheme) => (prevTheme === "light" ? "dark" : "light"))
+  }
+  return (
+    <ThemeContext.Provider value={{ theme, toggleTheme }}>
+      {children}
+    </ThemeContext.Provider>
+  )
+}
+
+function ThemeButton() {
+  const { theme, toggleTheme } = useContext(ThemeContext); // This link call the data provided by other component
+  return (
+    <button onClick={toggleTheme} style={{ backgroundColor: theme === "light" ? "white" : "#333", color:  theme === "light" ? "black" : "white" }}>
+      Cambiar tema
+    </button>
+  )
+}
 
 
 function App() {
@@ -28,7 +53,7 @@ function App() {
       {/* <h2>Counter with Effect</h2> */}
       {/* <CounterWithEffect /> */}
 
-      <Button blue>Hola</Button>
+      {/* <Button blue>Hola</Button>
 
       <br />
       <Text  />
@@ -38,7 +63,11 @@ function App() {
 
       <br />
 
+     */}
       <CounterPro />
+      <ThemeProvider>
+        <ThemeButton />
+      </ThemeProvider>
     </>
   )
 }
