@@ -12,6 +12,8 @@ import UserListWithLoading from './components/UserListWithLoading'
 import SearchPost from './components/SearchPost/SearchPost'
 
 import CounterPro from './components/CounterPro'
+
+import CounterProWithCustomHook from './components/CounterProWithCustomHook'
 import { createContext, useContext, useState } from 'react'
 // import './App.css'
 
@@ -64,7 +66,9 @@ function App() {
       <br />
 
      */}
-      <CounterPro />
+      {/* <CounterPro /> */}
+
+      <CounterProWithCustomHook />
       <ThemeProvider>
         <ThemeButton />
       </ThemeProvider>
