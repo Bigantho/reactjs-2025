@@ -20,6 +20,8 @@ import CounterProWithReactMemo from './components/CounterProWithReactMemo'
 
 
 import Button from './components/Button'
+
+import CounterTS from './components/CounterTS'
 // import './App.css'
 
 const ThemeContext = createContext() // Create a context to be share 
@@ -47,10 +49,15 @@ function ThemeButton() {
 }
 
 
+function greet(name: string): string{ // the first string types the prop, the second types the returned value
+  return `Hola ${name}`
+}
+
 function App() {
 
   const handleClick = () => alert("Ya estoy clickeado!")
-
+  console.log(greet("Anthuam"));
+  
   return (
     <>
       {/* <Counter /> */}
@@ -83,7 +90,8 @@ function App() {
         <ThemeButton />
       </ThemeProvider> */}
 
-      <Button onclick={handleClick} label={2}/>
+      <Button onclick={handleClick} label="Click me"/>
+      <CounterTS />
     </>
   )
 }
