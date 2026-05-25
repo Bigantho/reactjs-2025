@@ -3,7 +3,7 @@ import ToggleButton from './components/ToggleButton'
 import NameForm from './components/NameForm'
 import CounterWithEffect from './components/CounterWithEffect'
 import Card from './components/Card'
-import Button from './components/Button/Button'
+// import Button from './components/Button/Button'
 import Text from './components/Text'
 import StaticComponent from './components/StaticComponent'
 
@@ -17,6 +17,9 @@ import CounterProWithCustomHook from './components/CounterProWithCustomHook'
 import { createContext, useContext, useState } from 'react'
 
 import CounterProWithReactMemo from './components/CounterProWithReactMemo'
+
+
+import Button from './components/Button'
 // import './App.css'
 
 const ThemeContext = createContext() // Create a context to be share 
@@ -46,6 +49,8 @@ function ThemeButton() {
 
 function App() {
 
+  const handleClick = () => alert("Ya estoy clickeado!")
+
   return (
     <>
       {/* <Counter /> */}
@@ -72,11 +77,13 @@ function App() {
 
       {/* <CounterProWithCustomHook /> */}
 
-      <CounterProWithReactMemo/>
+      {/* <CounterProWithReactMemo/>
 
       <ThemeProvider>
         <ThemeButton />
-      </ThemeProvider>
+      </ThemeProvider> */}
+
+      <Button onclick={handleClick} label={2}/>
     </>
   )
 }
