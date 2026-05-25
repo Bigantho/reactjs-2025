@@ -15,6 +15,8 @@ import CounterPro from './components/CounterPro'
 
 import CounterProWithCustomHook from './components/CounterProWithCustomHook'
 import { createContext, useContext, useState } from 'react'
+
+import CounterProWithReactMemo from './components/CounterProWithReactMemo'
 // import './App.css'
 
 const ThemeContext = createContext() // Create a context to be share 
@@ -68,7 +70,10 @@ function App() {
      */}
       {/* <CounterPro /> */}
 
-      <CounterProWithCustomHook />
+      {/* <CounterProWithCustomHook /> */}
+
+      <CounterProWithReactMemo/>
+
       <ThemeProvider>
         <ThemeButton />
       </ThemeProvider>
